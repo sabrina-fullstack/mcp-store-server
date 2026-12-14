@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "customers": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\sabri\\mcp-day2\\index.js"
+      ]
+    }
+  }
+}

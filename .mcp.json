@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "customers": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:\\Users\\sabri\\mcp-day2\\index.js"
+      ],
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}
